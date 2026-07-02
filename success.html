@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DateVerse | Date Locked & Confirmed!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animation.css">
+    <link rel="stylesheet" href="css/darkmode.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="light-theme full-overflow-hidden">
+
+    <div class="cursor-glow" id="cursor-glow"></div>
+    <canvas id="background-canvas"></canvas>
+
+    <div class="floating-controls">
+        <button id="theme-toggle" class="fab-btn"><i class="fas fa-moon"></i></button>
+        <button id="music-toggle" class="fab-btn"><i class="fas fa-music"></i><span class="music-slash"></span></button>
+        <button id="restart-planner-btn" class="fab-btn alert-fab" title="Plan New Date"><i class="fas fa-undo-alt"></i></button>
+    </div>
+
+    <main class="success-page-wrapper">
+        <div class="container center-flex-content">
+            
+            <div class="celebration-headline" data-aos="fade-down" data-aos-duration="1000">
+                <h1 class="sparkle-text">Congratulations! ❤️</h1>
+                <p class="sub-headline">Our Perfect Date Is Officially Locked In The Universe</p>
+            </div>
+
+            <div id="invitation-card-capture-target" class="invitation-card-container" data-aos="zoom-in" data-aos-duration="1200">
+                <div class="invitation-card-glass">
+                    <div class="card-inner-glow border-pattern">
+                        
+                        <div class="invitation-brand-header">
+                            <span class="pass-label">OFFICIAL COUPLING PASS</span>
+                            <h2 class="card-title-logo">DateVerse</h2>
+                            <div class="card-heart-badge"><i class="fas fa-heart"></i></div>
+                        </div>
+
+                        <div class="invitation-details-grid">
+                            <div class="detail-item full-width-item">
+                                <span class="detail-caption">GUEST OF HONOR</span>
+                                <span class="detail-value" id="summary-name">Beautiful Person</span>
+                            </div>
+
+                            <div class="detail-item">
+                                <span class="detail-caption">TARGET DATE</span>
+                                <span class="detail-value" id="summary-date">October 24, 2026</span>
+                            </div>
+
+                            <div class="detail-item">
+                                <span class="detail-caption">RENDEZVOUS TIME</span>
+                                <span class="detail-value" id="summary-time">07:00 PM</span>
+                            </div>
+
+                            <div class="detail-item full-width-item">
+                                <span class="detail-caption">CHOSEN DESTINATION</span>
+                                <span class="detail-value" id="summary-place">Elegant Restaurant</span>
+                            </div>
+
+                            <div class="detail-item full-width-item">
+                                <span class="detail-caption">INDULGENCES RESERVED</span>
+                                <span class="detail-value food-tokens-list" id="summary-foods">
+                                    </span>
+                            </div>
+
+                            <div class="detail-item full-width-item" id="summary-message-wrapper">
+                                <span class="detail-caption">SPECIAL STATEMENT</span>
+                                <p class="detail-value italic-text-block" id="summary-message">"No special requirements added."</p>
+                            </div>
+                        </div>
+
+                        <div class="invitation-footer-seal">
+                            <span class="seal-text">SECURED VIA THE HEART PROTOCOL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="countdown-module-box" data-aos="fade-up" data-aos-duration="1000">
+                <h3>Time Remaining Until Our Adventure Begins</h3>
+                <div class="countdown-timer-display" id="countdown-timer">
+                    <div class="time-block">
+                        <span class="number" id="days-count">00</span>
+                        <span class="lbl">Days</span>
+                    </div>
+                    <div class="time-block">
+                        <span class="number" id="hours-count">00</span>
+                        <span class="lbl">Hours</span>
+                    </div>
+                    <div class="time-block">
+                        <span class="number" id="minutes-count">00</span>
+                        <span class="lbl">Mins</span>
+                    </div>
+                    <div class="time-block">
+                        <span class="number" id="seconds-count">00</span>
+                        <span class="lbl">Secs</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="action-buttons-hub" data-aos="fade-up" data-aos-delay="200">
+                <button id="download-card-btn" class="ripple-btn hub-btn download-style">
+                    <i class="fas fa-cloud-download-alt"></i> Download Invitation Pass (PNG)
+                </button>
+                <button id="replay-animation-btn" class="hub-btn secondary-style">
+                    <i class="fas fa-magic"></i> Fire Celebration Rockets
+                </button>
+            </div>
+
+        </div>
+    </main>
+
+    <audio id="bg-romantic-music" loop src="assets/music/romantic.mp3"></audio>
+    <audio id="sound-click" src="assets/sounds/click.mp3"></audio>
+    <audio id="sound-confetti" src="assets/sounds/success.mp3"></audio>
+    <audio id="sound-fireworks" src="assets/sounds/firework.mp3"></audio>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <script src="js/theme.js"></script>
+    <script src="js/music.js"></script>
+    <script src="js/fireworks.js"></script>
+    <script src="js/countdown.js"></script>
+    <script src="js/download.js"></script>
+    <script src="js/email-config.js"></script>
+    <script src="js/success.js"></script>
+</body>
+</html>

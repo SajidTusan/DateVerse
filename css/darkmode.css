@@ -1,0 +1,60 @@
+/* ==========================================================================
+   DateVerse System Dark Theme Extension File - Overrides Global Tokens
+   ========================================================================== */
+
+body.dark-theme {
+    --bg-gradient: linear-gradient(125deg, #180f1d 0%, #0f0a14 50%, #090e17 100%);
+    --card-bg: rgba(26, 17, 31, 0.55);
+    --card-border: rgba(255, 255, 255, 0.08);
+    --card-shadow: 0 16px 45px -10px rgba(0, 0, 0, 0.7);
+    
+    --text-main: #f3e7ff;
+    --text-muted: #a692b0;
+    --white: #1e1424;
+    --cursor-color: rgba(155, 81, 224, 0.25);
+}
+
+/* Specialized adjustments for high visibility in dark environment contexts */
+body.dark-theme .glass-card,
+body.dark-theme .invitation-card-glass {
+    background: rgba(26, 17, 31, 0.6);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+
+body.dark-theme .input-group input[type="text"],
+body.dark-theme .input-block input,
+body.dark-theme .textarea-block textarea {
+    background: rgba(0,0,0,0.3);
+    border-color: rgba(255,255,255,0.05);
+    color: #fff;
+}
+
+body.dark-theme .selection-item-card {
+    background: rgba(255,255,255,0.03);
+    border-color: rgba(255,255,255,0.05);
+}
+
+body.dark-theme .selection-item-card:hover {
+    background: rgba(255,255,255,0.07);
+}
+
+body.dark-theme .card-visual-frame {
+    background: rgba(255, 71, 126, 0.1);
+}
+
+body.dark-theme .food-token {
+    background: rgba(0, 0, 0, 0.3);
+    color: #fff;
+    border-color: rgba(255,255,255,0.05);
+}
+
+body.dark-theme .animated-navbar {
+    background: rgba(24, 15, 29, 0.7);
+    border-color: rgba(255,255,255,0.05);
+}
+
+body.dark-theme .secondary-style {
+    background: rgba(255,255,255,0.05);
+    color: #fff;
+    border-color: rgba(255,255,255,0.1);
+}

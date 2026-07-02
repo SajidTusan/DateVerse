@@ -1,0 +1,110 @@
+/* ==========================================================================
+   DateVerse System Responsive Adaptability Rules (Desktop / Tablet / Mobile)
+   ========================================================================== */
+
+@media (max-width: 992px) {
+    .planner-wrapper {
+        margin-top: 90px;
+    }
+    .selection-grid-container {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+        gap: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    :root {
+        --cursor-color: rgba(255, 71, 126, 0); /* Mute tracking aura on touch layouts */
+    }
+    
+    .cursor-glow {
+        display: none !important;
+    }
+
+    .glass-card {
+        padding: 30px 20px;
+    }
+
+    .brand-title {
+        font-size: 2.8rem;
+    }
+
+    .grid-2-col {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .animated-navbar {
+        padding: 15px 20px;
+    }
+
+    .nav-brand {
+        font-size: 1.8rem;
+    }
+
+    .proposal-buttons-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .action-btn {
+        width: 100%;
+        max-width: 280px;
+        padding: 14px 20px;
+    }
+
+    .invitation-details-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .full-width-item {
+        grid-column: span 1;
+    }
+
+    .action-buttons-hub {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .hub-btn {
+        width: 100%;
+    }
+    
+    .countdown-module-box {
+        padding: 20px;
+    }
+    
+    .time-block .number {
+        font-size: 1.6rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .brand-title {
+        font-size: 2.4rem;
+    }
+    
+    .highlight {
+        font-size: 2.2rem;
+    }
+
+    .main-question {
+        font-size: 1.25rem;
+    }
+
+    .selection-grid-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .selection-item-card {
+        padding: 15px 10px;
+    }
+
+    .card-visual-frame {
+        width: 55px;
+        height: 55px;
+        font-size: 1.5rem;
+    }
+}

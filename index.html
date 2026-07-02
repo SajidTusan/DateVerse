@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DateVerse | An Invitation to Forever</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animation.css">
+    <link rel="stylesheet" href="css/darkmode.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="light-theme">
+
+    <div id="loading-screen" class="loading-screen">
+        <div class="heart-loader">
+            <i class="fas fa-heart"></i>
+        </div>
+        <div class="progress-bar-container">
+            <div id="progress-bar" class="progress-bar"></div>
+        </div>
+        <p>Creating your universe...</p>
+    </div>
+
+    <div class="cursor-glow" id="cursor-glow"></div>
+
+    <canvas id="background-canvas"></canvas>
+
+    <div class="floating-controls">
+        <button id="theme-toggle" class="fab-btn" aria-label="Toggle Theme">
+            <i class="fas fa-moon"></i>
+        </button>
+        <button id="music-toggle" class="fab-btn" aria-label="Toggle Music">
+            <i class="fas fa-music"></i>
+            <span class="music-slash"></span>
+        </button>
+        <div class="volume-container">
+            <i class="fas fa-volume-down"></i>
+            <input type="range" id="volume-slider" min="0" max="1" step="0.1" value="0.5">
+            <i class="fas fa-volume-up"></i>
+        </div>
+    </div>
+
+    <main class="main-wrapper">
+        <section id="landing-stage" class="stage-container active">
+            <div class="glass-card" data-aos="zoom-in" data-aos-duration="1200">
+                <div class="card-header">
+                    <h1 class="brand-title">DateVerse</h1>
+                    <div class="heart-divider">
+                        <span class="line"></span>
+                        <i class="fas fa-heart pulse"></i>
+                        <span class="line"></span>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <h2 class="typewriter-text" id="typewriter"></h2>
+                    <div class="input-group">
+                        <i class="fas fa-user input-icon"></i>
+                        <input type="text" id="user-name-input" placeholder="Your beautiful name..." autocomplete="off" required>
+                        <span class="input-focus-line"></span>
+                    </div>
+                    <button id="continue-btn" class="ripple-btn primary-btn">
+                        <span>Continue Adventure</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section id="greeting-stage" class="stage-container hidden">
+            <div class="glass-card text-center" id="proposal-card">
+                <div class="card-body">
+                    <h2 id="greeting-title" class="greeting-heading">Hello, <span id="display-name" class="highlight">Beautiful</span> ❤️</h2>
+                    <p class="proposal-text">The stars have aligned, and my heart has a question for you...</p>
+                    <h3 class="main-question">Will you go on a dream date with me?</h3>
+                    
+                    <div class="proposal-buttons-container">
+                        <button id="yes-btn" class="ripple-btn action-btn yes-style">
+                            <i class="fas fa-heart"></i> YES ❤️
+                        </button>
+                        <button id="no-btn" class="action-btn no-style">
+                            NO 😒
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <audio id="bg-romantic-music" loop src="assets/music/romantic.mp3"></audio>
+    <audio id="sound-click" src="assets/sounds/click.mp3"></audio>
+    <audio id="sound-hover" src="assets/sounds/hover.mp3"></audio>
+    <audio id="sound-yes" src="assets/sounds/success.mp3"></audio>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+    <script src="js/theme.js"></script>
+    <script src="js/music.js"></script>
+    <script src="js/fireworks.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

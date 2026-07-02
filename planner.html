@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DateVerse | Plan Our Magical Date</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/themes/confetti.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animation.css">
+    <link rel="stylesheet" href="css/darkmode.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="light-theme">
+
+    <div class="cursor-glow" id="cursor-glow"></div>
+    <canvas id="background-canvas"></canvas>
+
+    <div class="floating-controls">
+        <button id="theme-toggle" class="fab-btn"><i class="fas fa-moon"></i></button>
+        <button id="music-toggle" class="fab-btn"><i class="fas fa-music"></i><span class="music-slash"></span></button>
+        <button id="back-to-home" class="fab-btn secondary-fab" title="Go Back"><i class="fas fa-chevron-left"></i></button>
+    </div>
+
+    <header class="animated-navbar">
+        <div class="nav-brand">DateVerse <i class="fas fa-heart text-pink"></i></div>
+        <div class="nav-status">Step 2: Designing Perfection</div>
+    </header>
+
+    <main class="planner-wrapper">
+        <div class="container">
+            <form id="date-planner-form" onsubmit="return false;">
+                
+                <section class="planner-section" data-aos="fade-up">
+                    <div class="section-title-wrapper">
+                        <div class="section-num">01</div>
+                        <h2>When shall our story update?</h2>
+                    </div>
+                    <div class="glass-card planning-card grid-2-col">
+                        <div class="input-block">
+                            <label for="date-picker"><i class="far fa-calendar-alt"></i> Pick a Magical Date</label>
+                            <input type="text" id="date-picker" placeholder="Select Date..." readonly required>
+                        </div>
+                        <div class="input-block">
+                            <label for="time-picker"><i class="far fa-clock"></i> Pick the Perfect Time</label>
+                            <input type="text" id="time-picker" placeholder="Select Time..." readonly required>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="planner-section" data-aos="fade-up">
+                    <div class="section-title-wrapper">
+                        <div class="section-num">02</div>
+                        <h2>Where shall we make memories?</h2>
+                    </div>
+                    <div class="selection-grid-container venues" id="venues-container">
+                        </div>
+                </section>
+
+                <section class="planner-section" data-aos="fade-up">
+                    <div class="section-title-wrapper">
+                        <div class="section-num">03</div>
+                        <h2>What treats are we indulging in? <span class="subtitle">(Select Multiple)</span></h2>
+                    </div>
+                    <div class="selection-grid-container foods" id="foods-container">
+                        </div>
+                </section>
+
+                <section class="planner-section" data-aos="fade-up">
+                    <div class="section-title-wrapper">
+                        <div class="section-num">04</div>
+                        <h2>Any special wishes or notes for me?</h2>
+                    </div>
+                    <div class="glass-card planning-card">
+                        <div class="textarea-block">
+                            <i class="far fa-comment-dots text-icon"></i>
+                            <textarea id="special-message" rows="4" placeholder="E.g., Please bring a red rose, or let's listen to jazz..."></textarea>
+                        </div>
+                    </div>
+                </section>
+
+                <div class="submit-wrapper" data-aos="zoom-in">
+                    <button type="submit" id="submit-plan-btn" class="ripple-btn process-submit-btn">
+                        <span>Plan Our Date ❤️</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <audio id="bg-romantic-music" loop src="assets/music/romantic.mp3"></audio>
+    <audio id="sound-click" src="assets/sounds/click.mp3"></audio>
+    <audio id="sound-hover" src="assets/sounds/hover.mp3"></audio>
+    <audio id="sound-select" src="assets/sounds/pop.mp3"></audio>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    
+    <script src="js/theme.js"></script>
+    <script src="js/music.js"></script>
+    <script src="js/planner.js"></script>
+</body>
+</html>
